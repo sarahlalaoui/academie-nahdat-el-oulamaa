@@ -1154,8 +1154,11 @@ section {
 .contact-form .btn {
   align-self: flex-start;
   background: var(--white);
+  color: #594735;
+  font-size: 1.5rem;
+  font-weight: 600;
+  padding: 1.2rem 2.5rem;
 }
-
 .contact-right {
   flex: 1;
   display: flex;
