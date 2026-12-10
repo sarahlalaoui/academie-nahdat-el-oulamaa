@@ -1211,6 +1211,15 @@ section {
     flex-direction: column;
   }
 }
+@media (max-width: 768px) {
+  .contact-form .btn {
+    display: inline-block;
+    width: auto;
+    max-width: 100%;
+    white-space: nowrap;
+    align-self: flex-start;
+  }
+}
 
 .footer {
   background: #2f2a24;
