@@ -1352,3 +1352,53 @@ html, body {
 * {
   box-sizing: border-box;
 }
+
+
+
+
+
+
+.home .content .montessori-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 12px 25px;
+  margin-bottom: 25px;
+  border: 1px solid #f6c36b;
+  border-radius: 50px;
+  background: rgba(255, 248, 235, 0.697);
+  color: #c08c33;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  position: relative;
+  z-index: 5;
+  margin-bottom: 2px !important;
+  transform: translateY(-30px);
+  margin-top: -2rem !important;
+}
+
+.content .montessori-badge i {
+    color: #bd9145 !important;
+  font-size: 1.5rem;
+}
+
+
+/* FIX MONTESSORI BADGE ON MOBILE */
+@media (max-width: 768px) {
+
+  .home {
+    padding-top: 16rem;
+  }
+
+  .montessori-badge {
+    transform: none !important;
+    margin-top: 1rem;
+    margin-bottom: 2rem !important;
+    position: relative;
+    z-index: 2;
+  }
+
+}
